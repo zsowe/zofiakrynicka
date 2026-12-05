@@ -1,0 +1,1 @@
+Add web-ready artwork photographs to this folder. Then reference them in js/script.js, for example assets/painting-01.jpg.
